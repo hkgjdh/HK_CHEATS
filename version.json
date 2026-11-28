@@ -2,7 +2,7 @@
     "version": "1.0",
     "title": "Loader Update",
     "message": "New version available! Refresh/reinstal loader to update new version.",
-    "blocked_loaders": ["NARUTO", "CROZN"],
+    "blocked_loaders": [],
     "maintenance_mode": false,
     "maintenance_message": "Server is under maintenance. Please try again later."
 }
