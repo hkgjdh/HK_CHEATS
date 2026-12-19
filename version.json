@@ -1,5 +1,5 @@
 {
-    "version": "1.0",
+    "version": "2.0",
     "title": "Loader Update",
     "message": "A new version is available! Refresh or reinstall the loader to update to the latest version.",
     "blocked_loaders": [],
